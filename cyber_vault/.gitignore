@@ -6,7 +6,6 @@ __pycache__/
 .env
 .env.*
 .streamlit/secrets.toml
-data/history.json
 data/*.tmp
 Thumbs.db
 .DS_Store
